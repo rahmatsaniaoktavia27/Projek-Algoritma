@@ -1,0 +1,11 @@
+nomor kamar,tipe kamar,tarif per hari,fasilitas,status,pasien,tgl masuk,tgl keluar,no nota
+KV01,VIP,1000000,"Bed, Lemari, TV, AC, Sofa, Meja, Kulkas, Dispenser, Water heater",Tersedia,-,-,-,-
+KV02,VIP,1000000,"Bed, Lemari, TV, AC, Sofa, Meja, Kulkas, Dispenser, Water heater",Tersedia,-,-,-,-
+KV03,VIP,1000000,"Bed, Lemari, TV, AC, Sofa, Meja, Kulkas, Dispenser, Water heater",Tersedia,-,-,-,-
+K11,Kelas 1,750000,"Bed, Lemari, TV, AC, Kursi, Meja, Water Heater",Tersedia,-,-,-,-
+K12,Kelas 1,750000,"Bed, Lemari, TV, AC, Kursi, Meja, Water Heater",Tersedia,-,-,-,-
+K21,Kelas 2,300000,"Bed, Lemari, TV, AC, Kursi, Meja",Tersedia,-,-,-,-
+K22,Kelas 2,300000,"Bed, Lemari, TV, AC, Kursi, Meja",Tersedia,-,-,-,-
+K31,Kelas 3,175000,"Bed, Lemari, AC, Kursi, Meja",Tersedia,-,-,-,-
+K32,Kelas 3,175000,"Bed, Lemari, AC, Kursi, Meja",Tersedia,-,-,-,-
+K00,Kelas 3,75000,"Bed, Lemari, Meja, Kursi",Tersedia,-,-,-,-
